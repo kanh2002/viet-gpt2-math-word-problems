@@ -1,0 +1,14 @@
+[
+  {
+    "id": 0,
+    "query_vi": "Susan đang chơi một trò chơi board game có 48 ô. Sau ba lượt, cô ấy đã đi được 11 ô. Cô ấy cần đi thêm bao nhiêu ô để đến ô cuối?",
+    "type": "GSM_Rephrased",
+    "model_output": "Susan cần đi thêm 48 - 11 = 37 ô để đến ô cuối. Đáp án là: 37"
+  },
+  {
+    "id": 1,
+    "query_vi": "Một tam giác có hai cạnh bằng 7 và cạnh còn lại bằng 5. Chu vi tam giác là bao nhiêu?",
+    "type": "MATH_Rephrased",
+    "model_output": "Chu vi tam giác bằng 7 + 7 + 5 = 19. Đáp án là: 19"
+  }
+]
